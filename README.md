@@ -1,4 +1,6 @@
 # new обход
+![Версия](https://img.shields.io/github/v/release/smadexk/new-obhod-releases)
+![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-obhod-releases/total)
 
 Программа для Windows: обход блокировок YouTube и Discord через Zapret и ускорение Telegram через локальный прокси. Всё в одном окне, без установки.
 
