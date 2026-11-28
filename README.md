@@ -1,6 +1,19 @@
-# new обход
+<div align="center">
+  <img width="128" height="128" alt="Глитч-граффити «new» (1)" src="https://github.com/user-attachments/assets/abceebbd-f6e8-413b-bd6b-7136cf2d3aa1" />
+</div>
+
+<div align="center">
+
+### new обход
+
+Обход блокировок YouTube и Discord и ускорение Telegram в одной программе для Windows.
+
 ![Версия](https://img.shields.io/github/v/release/smadexk/new-obhod-releases)
 ![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-obhod-releases/total)
+![Языки](https://img.shields.io/badge/языки-RU%20%7C%20EN-2ea44f)
+![ОС](https://img.shields.io/badge/ОС-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
+
+</div>
 
 Программа для Windows: обход блокировок YouTube и Discord через Zapret и ускорение Telegram через локальный прокси. Всё в одном окне, без установки.
 
